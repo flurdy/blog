@@ -18,13 +18,6 @@ tags:
 - fatigue
 ---
 
-<!--
-Sequel to Mob Together ({{site.baseurl}}/2026/02/mob-together-when-ai-joins-the-team.html).
-Rule: anything already argued there gets one sentence and a link, never a re-explanation.
-Spine: stopping together. Directing is the setup (why I am tired), the council is the proposal, stopping is the destination.
-Lead with the fatigue, first person.
--->
-
 ## I'm tired
 
 It's Tuesday. I have six agents running across three repositories. One is migrating a database schema. Two are writing tests for a feature I specified before lunch. One is refactoring something I asked about on Monday and had forgotten. Two are waiting for me to answer a question.
