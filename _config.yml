@@ -137,6 +137,8 @@ exclude:
   - vendor/ruby/
   - kube
   - AGENTS.md
+  - README.md
+  - docs
   - .claude
   - .cursor
   - .vscode

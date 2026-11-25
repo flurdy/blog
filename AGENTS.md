@@ -14,6 +14,7 @@ This is a Jekyll blog repository for [blog.flurdy.com](https://blog.flurdy.com).
 ```
 _posts/          # Published blog posts (markdown)
 _drafts/         # Unpublished drafts
+docs/            # Repository docs, excluded from the site
 _layouts/        # Page templates (post.html, page.html, archive-*.html)
 _includes/       # Reusable components (header, footer, sidebar)
 _sass/           # ITCSS-organized stylesheets
@@ -36,38 +37,8 @@ Other useful Jekyll flags:
 
 ## Writing Posts
 
-### Post Front Matter Template
-
-```yaml
----
-layout: post
-title: "Post Title Here"
-description: "Brief description for meta tags and previews"
-date: "YYYY-MM-DDTHH:MM:SS.000Z"
-author: flurdy
-image: /posts/YYYY/MM/image-small.jpg
-image-large: /posts/YYYY/MM/image-large.jpg
-image-alt: "Descriptive alt text"
-image-attribution: "Photo by Creator Name"
-image-attribution-link: https://source.url
-image-attribution-license: "Unsplash License"
-tags:
-  - tag1
-  - tag2
----
-```
-
-### File Naming
-
-- Posts: `_posts/YYYY-MM-DD-slug-title.md`
-- Images: `img/posts/YYYY/MM/descriptive-name.jpg`
-
-### Content Guidelines
-
-- Use markdown (kramdown flavor)
-- Keep paragraphs concise
-- Include meaningful images with proper attribution
-- Add relevant tags for categorization
+Follow [docs/writing-a-post.md](docs/writing-a-post.md): idea, draft, second-opinion quorums, refinement,
+images and attribution, preview, build check and publishing. Never publish or push unasked.
 
 ## Build & Deploy
 
@@ -109,19 +80,6 @@ Only master branch triggers deployment.
   - `5-trumps/` - Utility overrides
 
 ## Common Tasks
-
-### Add a New Post
-
-1. Create `_posts/YYYY-MM-DD-title-slug.md` with front matter
-2. Add images to `img/posts/YYYY/MM/`
-3. Write content in markdown
-4. Test locally with `docker-compose up`
-
-### Work on Draft
-
-1. Create/edit in `_drafts/` (no date prefix needed)
-2. Run with `--drafts` flag to preview
-3. Move to `_posts/` with date prefix when ready
 
 ### Update Styles
 

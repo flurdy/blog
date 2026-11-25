@@ -6,3 +6,4 @@ kube
 
 .vscode/
 .beads.gate.lock*
+.artifacts/

@@ -17,6 +17,10 @@ A blog migrated from Blogger to Jekyll.
 
 http://localhost:4000/
 
+### Writing a post
+
+See [docs/writing-a-post.md](docs/writing-a-post.md).
+
 
 ### License
 * Software License: MIT
