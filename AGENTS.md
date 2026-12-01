@@ -6,8 +6,8 @@ This is a Jekyll blog repository for [blog.flurdy.com](https://blog.flurdy.com).
 
 - **Jekyll 4.1** with kramdown markdown
 - **Local dev**: `docker compose up` → http://localhost:4000
-- **Build checks**: run through Docker Compose; Ruby is not installed on the host
-- **CI/CD**: CircleCI builds and pushes to Quay.io on master
+- **Build checks**: run through Docker Compose with Ruby 3.4.4
+- **Production**: Cloudflare Pages builds `master` and serves `blog.flurdy.com`
 
 ## Repository Structure
 
@@ -58,15 +58,11 @@ One-off build in the Compose image, including drafts, without touching `_site/`:
 docker compose run --rm --no-deps jekyll jekyll build --drafts --limit_posts 10 --destination /tmp/_site
 ```
 
-CI runs `bundle exec jekyll build` (output in `_site/`).
+Omit `--limit_posts 10` when verifying an older post or the full site.
 
-### CI/CD Pipeline (CircleCI)
+### Production (Cloudflare Pages)
 
-1. Build: Jekyll generates `_site/`
-2. Docker: Creates nginx container with static files
-3. Push: Deploys to quay.io/flurdy/blog.flurdy.com
-
-Only master branch triggers deployment.
+Pages installs the dependencies from `Gemfile.lock` and runs `jekyll build` on `master` (output in `_site/`). Use Ruby 3.4.4 and the locked Bundler version to reproduce its build locally. The repository also contains an older CircleCI/Quay workflow.
 
 ## Theme & Styling
 

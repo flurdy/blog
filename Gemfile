@@ -9,6 +9,11 @@ source "https://rubygems.org"
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
 gem "jekyll", "~> 4.1.0"
+# Jekyll 4.1 and its dependencies expect these libraries from older Ruby releases.
+gem "base64"
+gem "bigdecimal"
+gem "csv"
+gem "webrick" # Local preview server.
 
 gem "bundler"
 # gem "html-proofer"
