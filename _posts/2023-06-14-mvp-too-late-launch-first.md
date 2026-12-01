@@ -44,10 +44,10 @@ Or your ingress tools can then start to filter 0.001% of traffic to your service
 
 Maybe other minor launches that act similarly.
 
-![Cheetah camouflage]({{site.baseurl}}/img/posts/2023/06/camouflage.jpg)]
+[![Cheetah almost hidden in tall dry grass]({{site.baseurl}}/img/posts/2023/06/cheetah-hidden-grass-small.jpg)]({{site.baseurl}}/img/posts/2023/06/cheetah-hidden-grass.jpg)
 {:.post-photo-narrow}
 
-_[Photo via Safaris Africana](https://safarisafricana.com/animal-camouflage/)_
+_AI generated image with Recraft. CC-by_
 {:.post-photo-license}
 
 ### MVP is too late
