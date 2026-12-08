@@ -2,7 +2,7 @@
 layout: post
 title: "Different Stories, Same Huddle"
 slug: different-stories-same-huddle
-description: "Remote developers on different stories in one drop-in call: swarming when the work needs it, sharing what their agents found, and free to come and go."
+description: "A remote pod in a Slack huddle for hours a day: each on our own ticket, sharing how we use our agents, and free to come and go."
 date: '2026-11-25T12:00:00.000Z'
 author: flurdy
 tags:
@@ -13,66 +13,58 @@ tags:
 - mob
 ---
 
-The standup on my new engagement is chattier than I'm used to. There's room to talk beyond a quick round of updates.
+My current client has a long standup with a lot of socialising. I like it. It reminded me of how the team I was on until recently worked, and I want more of that.
 
-It reminded me of something I miss: spending big chunks of the day on a call with a few other developers. Each of us on our own story, or all on one when it needed it. Agents doing the grunt work. Questions asked out loud. Join when it suits, leave when it doesn't.
+On that team we would spend hours each day in a Slack huddle. Mostly a small pod of three to five developers and QAs.
 
-Call it a drop-in pod. Different stories, same huddle.
+## Not a mob, not a pair
 
-## Not a meeting, not a mob
+I've written about [mobbing with AI]({{site.baseurl}}/2026/02/mob-together-when-ai-joins-the-team.html) and about [a council that stops together]({{site.baseurl}}/2026/09/the-agent-council-stopping-together.html). This was looser than both. It wasn't a focused mob session, and it wasn't strict pair programming either. More of a meandering huddle.
 
-I've written about [mobbing with AI in the room]({{site.baseurl}}/2026/02/mob-together-when-ai-joins-the-team.html), and about [a small council that stops together]({{site.baseurl}}/2026/09/the-agent-council-stopping-together.html). This is looser than both.
+Usually someone was sharing their screen, while others worked on their own ticket. Often several of us were sharing at once.
 
-Nobody presents. There's no screen everyone has to watch, and nobody has to stay to the end. We each have our own work and our own agents. The call stays open. Everyone's within earshot.
+Everyone got feedback from the team instantly. PRs were approved straight away, and changes were tested by several people quickly.
 
-It sits between mobbing all day and working alone.
+## Talking about the agents
 
-## Swarm, then spread out
+These days most of the talk was about AI. How to organise good prompts for Claude. Watching the agents do the actual work. Tips on skills and orchestration, all day long.
 
-If a story needs a few more heads, whoever's free piles in. We work out the problem together, talk through an approach and look at what comes back.
-
-Afterwards we go back to our own stories, with the call still open. A question is only a sentence away.
-
-## Agents working, people learning
-
-There's plenty to talk about. How someone framed a problem. What they asked an agent to do. What came back, and whether it was actually any good.
-
-I like hearing how other people approach things. Without the call, that thinking stays in someone's private chat with an AI. You might review their code without ever hearing how they got there.
-
-Not every conversation needs to improve a prompt or unblock a story. We chat. We get to know each other while we work. Remote, that's easy to lose.
+I miss that most. Without the huddle, how someone gets a good result from an agent stays in their private chat with it. You review their code without ever hearing how they got there.
 
 ## Come and go
 
-Being on the call doesn't mean giving it your full attention all day. People drop off for meetings, focus time or a break, and come back when it suits them.
+People joined and left all day. Long breaks for lunch. Meetings, focus time, whatever they needed.
 
-Make it compulsory and it's just a very long meeting.
+So it was never a stressful, strict, weary long meeting. Make it compulsory and that's exactly what it becomes.
 
-It doesn't have to happen every day either. The pod forms when enough of us are around and want to work that way.
+We didn't do it every day either. The pod formed when enough of us were around and wanted to.
 
-## Where I've seen it
+## Found by accident
 
-I saw it work best on my previous engagement. Four or five of us would spend big chunks of the day in a Slack huddle, often on quite different stories.
+This isn't a revolutionary way of working. We came upon it by accident.
 
-It had happened on and off for months, but really took hold during a run of security incidents. Some of those days ran into the evening. That was a crisis, and not something I'd recommend.
+After several critical incidents we had long huddles to fix things quickly. Some ran late, which I don't recommend. But people realised it was an effective way to work, and not stressful once the urgency had gone. So we kept huddling for ordinary work.
 
-Once we were back to ordinary work, we kept doing it. We didn't need every task to be urgent, or everyone to be on the same thing.
-
-The useful part was having each other there, not working late.
+For a remote team it also helps with the cabin fever. We chatted and got to know each other while we worked.
 
 ## Tooling I'd like
 
-Slack huddles get a lot right. Several of us can share our screens at once, so nobody has to present while everyone else watches.
+Slack huddles get a lot right, especially letting several people share screens at once. But splitting off was awkward. Leave the team channel for a DM or private channel and the huddle disappears from view, and not everyone can join the chat.
 
-But in an office you can see a few colleagues gathered round a desk and wander over. Remote, the tools have to show you. Here's what I'd like:
+Secret huddles aren't particularly friendly. What I'd like:
 
-- **Visible side huddles.** Two of us split off into a smaller huddle that's listed next to the main one in the team channel, with a topic, who's in it and its own thread. A PM or colleague can find it and knock with a quick question.
+- **Visible side huddles.** Two of us split off into a smaller huddle, listed next to the main one in the team channel with a topic and who's in it. A PM can find it and knock with a quick question.
 - **One click back.** Leave the side huddle and rejoin the main one without hunting for a channel.
-- **Shared agent output.** An easy way to show what an agent just returned, without a full screen share.
+- **Shared agent output.** Show what an agent just returned without a full screen share.
 
 Some conversations are private, and nobody has to be available all the time. But everyday collaboration shouldn't be hidden.
 
-## Make room for it
+## Yet
 
-I'm not proposing another ceremony, or that everyone spends their day on a call. Just leave the door open.
+At my current client we have the long, chatty standup, though not the long pod huddles. Yet.
 
-I liked having colleagues nearby, even though we were physically apart. It felt like a team. I enjoyed it, and it didn't wear me out.
+I'm not proposing another ceremony, or that everyone spends their day on a call. Just leave the huddle open and see who drops in. I will evangelise.
+
+
+_Drafted with AI assistance; the opinions are mine._
+{:.post-photo-license}
