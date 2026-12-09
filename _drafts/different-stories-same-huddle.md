@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Different Stories, Same Huddle"
-slug: different-stories-same-huddle
+title: "Drop-In Huddles: No Lone AI Silos"
+slug: drop-in-huddles
 description: "A remote pod in a Slack huddle for hours a day: each on our own ticket, sharing how we use our agents, and free to come and go."
 date: '2026-11-25T12:00:00.000Z'
 author: flurdy
