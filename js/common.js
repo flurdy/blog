@@ -55,8 +55,10 @@ $(function() {
 
   $(".post-sidebar-toggle").on("click", function () {
     var expanded = this.getAttribute("aria-expanded") === "true";
+    var label = expanded ? "Show sidebar" : "Hide sidebar";
     this.setAttribute("aria-expanded", !expanded);
-    this.textContent = expanded ? "Show sidebar" : "Hide sidebar";
+    this.setAttribute("aria-label", label);
+    this.setAttribute("title", label);
   }).removeAttr("hidden");
 
 
