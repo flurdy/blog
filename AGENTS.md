@@ -4,9 +4,9 @@ This is a Jekyll blog repository for [blog.flurdy.com](https://blog.flurdy.com).
 
 ## Quick Reference
 
-- **Jekyll 4.1** with kramdown markdown
+- **Jekyll 4.4** with Kramdown and Dart Sass
 - **Local dev**: `docker compose up` → http://localhost:4000
-- **Build checks**: run through Docker Compose with Ruby 3.4.4
+- **Build checks**: run through Docker Compose with the Ruby version in `.ruby-version`
 - **Production**: Cloudflare Pages builds `master` and serves `blog.flurdy.com`
 
 ## Repository Structure
@@ -45,7 +45,7 @@ images and attribution, preview, build check and publishing. Never publish or pu
 ### Local Development
 
 ```bash
-docker-compose up
+docker compose up
 # Browse http://localhost:4000
 # LiveReload on port 35729
 ```
@@ -62,7 +62,7 @@ Omit `--limit_posts 10` when verifying an older post or the full site.
 
 ### Production (Cloudflare Pages)
 
-Pages installs the dependencies from `Gemfile.lock` and runs `jekyll build` on `master` (output in `_site/`). Use Ruby 3.4.4 and the locked Bundler version to reproduce its build locally. The repository also contains an older CircleCI/Quay workflow.
+Pages installs the dependencies from `Gemfile.lock` and runs `bundle exec jekyll build` on `master` (output in `_site/`). See [the build toolchain](docs/build.md) for version constraints and production checks. The older CircleCI/Quay workflow does not deploy Pages.
 
 ## Theme & Styling
 
@@ -79,12 +79,12 @@ Pages installs the dependencies from `Gemfile.lock` and runs `jekyll build` on `
 
 ### Update Styles
 
-1. Find relevant file in `_sass/` hierarchy
-2. Edit SCSS
-3. Jekyll auto-recompiles on save
+1. Find the relevant partial in `_sass/` and import its dependencies with `@use`.
+2. Register new style modules in `css/main.scss` in cascade order.
+3. Jekyll compiles the stylesheet to `/css/main.css` on save.
 
 ## Dependencies
 
 - Ruby gems defined in `Gemfile`
 - Key plugins: jekyll-feed, jekyll-paginate, jekyll-sitemap, jekyll-archives
-- Run `bundle install` if adding/updating gems
+- Compose uses a frozen lockfile. Follow [the update procedure](docs/build.md) for gem changes.

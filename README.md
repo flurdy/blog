@@ -11,11 +11,9 @@ A blog migrated from Blogger to Jekyll.
 
 ### Run
 
-```docker-compose up```
+Run `docker compose up` and browse http://localhost:4000/.
 
-### Browse
-
-http://localhost:4000/
+See [the build toolchain](docs/build.md) for version constraints, dependency updates and full builds.
 
 ### Writing a post
 

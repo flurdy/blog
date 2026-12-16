@@ -128,7 +128,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - _imports
+  - .artifacts
   - .beads
+  - .beads.gate.lock
   - docker-compose.yml
   - Dockerfile
   - node_modules
