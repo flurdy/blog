@@ -7,7 +7,7 @@ services:
       JEKYLL_ENV: docker
       BUNDLE_FROZEN: 'true'
     entrypoint: [sh, -ec, 'bundle install && exec bundle exec "$$@"', --]
-    command: [jekyll, serve, --host, 0.0.0.0, --force_polling, --livereload, --drafts, --limit_posts, '10', --incremental]
+    command: [jekyll, serve, --host, 0.0.0.0, --livereload, --drafts, --limit_posts, '10', --incremental]
     ports:
       - 4000:4000
       - 35729:35729
