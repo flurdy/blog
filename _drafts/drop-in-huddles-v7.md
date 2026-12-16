@@ -19,9 +19,9 @@ The standup on my new engagement is chattier than I'm used to. The actual update
 
 Most of us turn up at 10am sharp. You don't have to, though 10ish helps.
 
-We're all remote and I like the relaxed setup. You get to know the people you work with a bit better. And a good natter helps with the cabin fever.
+We're all remote and I like the relaxed setup. You get to know the people you work with a bit better.
 
-A colleague called it the "meandering standup". It reminded me of another team I was on recently. We'd carry on chatting whilst we worked, in what I'd call a drop-in huddle.
+A colleague called it the "meandering standup". It reminded me of another team I was on recently. Our conversations meandered on for hours whilst we worked. We dipped in and out of what I'd call a drop-in huddle.
 
 ## Drop in, drop out
 
@@ -79,6 +79,14 @@ Then there's the one person with access to a particular system. If they were in 
 
 Or better still, invite them into the huddle for a bit.
 
+## Cabin fever
+
+Of course I didn't always drop back in after lunch because I needed a pull request approved. Quite often I just fancied a natter.
+
+You can spend a fair chunk of your day on video calls when you work from home and still get cabin fever. Especially if you only ever talk about work.
+
+Not every conversation in the huddle was about work. Far from it.
+
 ## How it started
 
 We stumbled across this way of working after a few critical security incidents. We had some long-running Slack huddles with people from across the company. We got the fixes out rather quickly.
@@ -91,9 +99,15 @@ These days I know exactly who to ask. Claude. The snag is that the rest of you n
 
 ## Future tooling
 
-One thing I'd quite like is the equivalent of pulling up a chair next to somebody for a few minutes. If you're sharing your screen to show us a bug, I'd like to be able to follow what your agent is up to as well, without having to ask you to keep switching windows.
+I'd quite like to be able to do the equivalent of saying "Shall we take this next door?"
 
-And when you stop sharing I'd lose sight of it. I don't particularly want the whole team reading over my shoulder all day either.
+If two of us get into a lengthy discussion about a bug of little interest to the others, we could splinter off into a little subhuddle. The others could see where we'd gone and wander in if they fancied it. Once we'd sorted it out we'd wander back into the main huddle, without interrupting whatever was going on in there.
+
+Or I might just want to pull up a chair next to you for a few minutes. Whilst you're showing the others how to reproduce the bug, you could let me follow what your agent is up to without having to keep switching windows.
+
+Mind you, back in 2009 I [had a good rant about open-plan offices]({{site.baseurl}}/2009/12/islands-and-lagoones-office-open-plan.html). My preferred arrangement was a room with three to six people who worked together. Much the size of our huddle, come to think of it.
+
+I'd still like to be able to shut the door.
 
 ## Make room for it
 
