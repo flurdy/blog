@@ -5,6 +5,12 @@ slug: drop-in-huddles
 description: "We kept a Slack huddle open for hours a day. We worked on different tickets, dropped in and out, and learnt how the others used their AI agents."
 date: '2026-12-10T16:25:00.000Z'
 author: flurdy
+image: /posts/2026/12/puffins-trio-small.jpg
+image-large: /posts/2026/12/puffins-trio.jpg
+image-alt: Three Atlantic puffins in the mist, two looking left and the third facing the camera
+image-attribution: Dreierprofil, by Henning Allmers (Hallmers)
+image-attribution-link: https://commons.wikimedia.org/wiki/File:Dreierprofil.jpg#Licensing
+image-attribution-license: CC BY-SA 3.0 (cropped)
 tags:
 - remote
 - team
@@ -53,6 +59,12 @@ For example, did we not fix a similar bug a few months ago? Get the agent to dig
 
 I doubt I'd ever arrange a meeting or start a thread to discuss a prompt I hadn't finished typing.
 
+[![Over the shoulder of a developer at a home desk; on the monitor, colleagues in a video huddle smile beside an AI chat window]({{site.baseurl}}/img/posts/2026/12/huddle-prompting-small.png)]({{site.baseurl}}/img/posts/2026/12/huddle-prompting.png)
+{:.post-photo-narrow}
+
+_AI generated image with Recraft. CC-by_
+{:.post-photo-license}
+
 I certainly learnt a lot about how the others used their agents. And I got to show them how I'd set up my own tools and skills to automate some of the things I do every day.
 
 ## No AI silos
@@ -60,6 +72,12 @@ I certainly learnt a lot about how the others used their agents. And I got to sh
 I often see developers working away on their own tickets with their own AI agents. Which is exactly what I've just described us doing.
 
 The difference is we could see what the others were asking their agents. And we could chip in.
+
+[![A row of one-person office booths, each with a developer alone at a laptop, ending in an open booth where a group works together]({{site.baseurl}}/img/posts/2026/12/huddle-booths-small.png)]({{site.baseurl}}/img/posts/2026/12/huddle-booths.png)
+{:.post-photo-narrow}
+
+_AI generated image with Recraft. CC-by_
+{:.post-photo-license}
 
 I've been [complaining about the lack of context in code reviews]({{site.baseurl}}/2013/11/code-review-with-people-you-dont-like.html) for years. I could review every pull request you raise and still have very little idea how you use your agents. Most of that work [disappears into your chat history]({{site.baseurl}}/2026/09/the-agent-council-stopping-together.html).
 
@@ -78,6 +96,12 @@ Then there's the one person with access to a particular system. If they were in 
 Of course it wasn't always a pull request that brought me back. Often I just fancied the banter. Plenty of what we talked about in the huddle had nothing to do with work.
 
 You can spend a fair chunk of your day on video calls when you work from home and still get cabin fever. Especially if you only ever talk about work.
+
+[![Someone in headphones laughing at their home desk by a snowy window, colleagues grinning on the monitor and a cup of tea in front]({{site.baseurl}}/img/posts/2026/12/huddle-cabin-fever-small.png)]({{site.baseurl}}/img/posts/2026/12/huddle-cabin-fever.png)
+{:.post-photo-narrow}
+
+_AI generated image with Recraft. CC-by_
+{:.post-photo-license}
 
 ## How it started
 
@@ -100,6 +124,12 @@ I'd quite like to be able to do the equivalent of saying "Shall we take this nex
 If two of us get into a lengthy discussion about a bug of little interest to the others, we could splinter off into a subhuddle. The others could see where we'd gone and wander in if they were curious. Once we'd sorted it out we'd wander back into the main huddle, without interrupting whatever was going on in there.
 
 Or I might just want to pull up a chair next to you for a few minutes. Whilst you're showing the others how to reproduce the bug, you could let me follow what your agent is up to without you having to keep switching windows.
+
+[![A small office where a team works at shared screens while, through an open glass door, two colleagues work through a bug in a side room]({{site.baseurl}}/img/posts/2026/12/huddle-next-door-small.png)]({{site.baseurl}}/img/posts/2026/12/huddle-next-door.png)
+{:.post-photo-narrow}
+
+_AI generated image with Recraft. CC-by_
+{:.post-photo-license}
 
 Mind you, back in 2009 I [had a good rant about open-plan offices]({{site.baseurl}}/2009/12/islands-and-lagoones-office-open-plan.html). My preferred arrangement was a room with three to six people who worked together. Much the size of our huddle, come to think of it.
 
