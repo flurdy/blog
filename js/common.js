@@ -53,6 +53,13 @@ $(function() {
   }
 
 
+  $(".post-sidebar-toggle").on("click", function () {
+    var expanded = this.getAttribute("aria-expanded") === "true";
+    this.setAttribute("aria-expanded", !expanded);
+    this.textContent = expanded ? "Show sidebar" : "Hide sidebar";
+  }).removeAttr("hidden");
+
+
   /* =======================
   // Reveal Image
   ======================= */

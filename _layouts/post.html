@@ -26,7 +26,8 @@ layout: default
 {% endif %}
 
 <div class="container container-post">
-	<div class="row">
+	<div class="row post-layout">
+		<button type="button" class="post-sidebar-toggle" aria-controls="post-sidebar" aria-expanded="true" hidden>Hide sidebar</button>
 		<article class="col col-12 col-t-8 post">
 			<div class="post-content">
 
@@ -177,7 +178,7 @@ layout: default
 			{% endif %}
 	</article> <!-- /.post -->
 
-	<div class="col col-12 col-t-4">
+	<div id="post-sidebar" class="col col-12 col-t-4">
 		{% include sidebar.html %}
 	</div>
 
