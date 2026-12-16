@@ -3,7 +3,7 @@ layout: post
 title: "Drop-in huddles, avoiding AI silos"
 slug: drop-in-huddles
 description: "We kept a Slack huddle open for hours a day. We worked on different tickets, dropped in and out, and learnt how the others used their AI agents."
-date: '2026-12-10T16:25:00.000Z'
+date: '2026-12-15T16:25:00.000Z'
 author: flurdy
 image: /posts/2026/12/puffins-trio-small.jpg
 image-large: /posts/2026/12/puffins-trio.jpg
