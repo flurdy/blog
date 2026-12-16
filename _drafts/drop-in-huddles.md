@@ -49,6 +49,12 @@ There'd usually be one main story and whoever was working on it would share thei
 
 We'd often swarm on the main story for a while. Then one by one we'd go back to our own tickets, still in the same huddle. We'd drift back and forth like that all day.
 
+[![Over the shoulder of a developer at a home desk; on the monitor, colleagues in a video huddle smile beside an AI chat window]({{site.baseurl}}/img/posts/2026/12/huddle-prompting-small.png)]({{site.baseurl}}/img/posts/2026/12/huddle-prompting.png)
+{:.post-photo-narrow}
+
+_AI generated image with Recraft. CC-by_
+{:.post-photo-license}
+
 ## Watching each other prompt
 
 The big difference from similar calls I've been on over the years was that this time our AI agents were doing most of the grunt work.
@@ -58,12 +64,6 @@ So much of the discussion was about what we were asking Claude to do. We'd sugge
 For example, did we not fix a similar bug a few months ago? Get the agent to dig out that fix, use a skill or an MCP server to find the logs, and see if there's a pattern. Or could we get a couple of subagents to investigate different parts of the problem in parallel?
 
 I doubt I'd ever arrange a meeting or start a thread to discuss a prompt I hadn't finished typing.
-
-[![Over the shoulder of a developer at a home desk; on the monitor, colleagues in a video huddle smile beside an AI chat window]({{site.baseurl}}/img/posts/2026/12/huddle-prompting-small.png)]({{site.baseurl}}/img/posts/2026/12/huddle-prompting.png)
-{:.post-photo-narrow}
-
-_AI generated image with Recraft. CC-by_
-{:.post-photo-license}
 
 I certainly learnt a lot about how the others used their agents. And I got to show them how I'd set up my own tools and skills to automate some of the things I do every day.
 
