@@ -13,7 +13,7 @@ tags:
 - kubernetes
 - hosting
 - PAAS
-- Infrastructure
+- infrastructure
 ---
 
 ## When is a PAAS the right tool?

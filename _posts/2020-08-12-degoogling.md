@@ -11,10 +11,10 @@ image-attribution: Cpl. Kelsey Dornfeld
 image-attribution-link: https://commons.wikimedia.org/wiki/File:Joint_forces_decontaminate_the_flight_line_071317-M-PY134-113.jpg
 image-attribution-license: Public domain
 tags:
-- Google
+- google
 - Privacy
 - Dependency
-- Risk
+- risk
 - Redundancy
 ---
 

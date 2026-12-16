@@ -11,9 +11,9 @@ image-attribution-link: https://www.flickr.com/photos/adulau/2428604542
 image-attribution-license: CC by-sa
 tags:
 - Microservices
-- Development
-- Architecture
-- Productivity
+- development
+- architecture
+- productivity
 ---
 
 ## Shed no tears when quickly culling services.
