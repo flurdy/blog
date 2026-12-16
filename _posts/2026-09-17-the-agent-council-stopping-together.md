@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "The Agents Never Stop. A Council Can."
+title: 'Stop the "one more prompt"'
 slug: the-agent-council-stopping-together
-description: AI agents always have another task to suggest. Could a small council sharing direction and a finish time make it easier to close the laptop?
+description: AI agents always have one more prompt to suggest, and on your own the day never ends. A small council sharing direction and a finish time helps you stop.
 date: '2026-09-17T12:00:00.000Z'
 author: flurdy
 image: /posts/2026/09/someone-says-stop-wide-small.png
