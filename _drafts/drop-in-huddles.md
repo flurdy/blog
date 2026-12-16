@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "Drop-In Huddles: No Lone AI Silos"
+title: "Drop-In Huddles, avoid the Lone AI Silos"
 slug: drop-in-huddles
-description: "A remote pod in a Slack huddle for hours a day: each on our own ticket, sharing how we use our agents, and free to come and go."
-date: '2026-11-25T12:00:00.000Z'
+description: "A remote pod in a Slack huddle for hours a day, working on several tickets, sharing how we use our agents, and free to come and go."
+date: '2026-12-10T16:25:00.000Z'
 author: flurdy
 tags:
 - remote
@@ -13,58 +13,68 @@ tags:
 - mob
 ---
 
-My current client has a long standup with a lot of socialising. I like it. It reminded me of how the team I was on until recently worked, and I want more of that.
+## Social Standup
 
-On that team we would spend hours each day in a Slack huddle. Mostly a small pod of three to five developers and QAs.
+The standup in my new engagement is chattier than I have been used to. There's room to talk beyond a quick round of updates. That is deliberate. The team is all remote and the informal chats are great for team building and also individual health. I like the relaxed setup.  Most of us turn up at 10am sharp, but you don’t have to. A colleague called it the "meandering standup".
+
+It reminded me of another team I was on. We carried on chatting while we worked all day, in what I'd call a "drop-in huddle".
+
+## Drop in, drop out
+
+We had a Slack huddle open for hours each day, working together. It was a big team, but usually only four or five of us were in the huddle, mostly developers and testers. Designers and managers dropped in too.
+
+People would join when they were available, then drop out for lunch, meetings, school runs or just when they wanted to focus on their own for a while. 
 
 ## Not a mob, not a pair
 
-I've written about [mobbing with AI]({{site.baseurl}}/2026/02/mob-together-when-ai-joins-the-team.html) and about [a council that stops together]({{site.baseurl}}/2026/09/the-agent-council-stopping-together.html). This was looser than both. It wasn't a focused mob session, and it wasn't strict pair programming either. More of a meandering huddle.
+We would be in the same huddle, but working on different tickets. If anyone got stuck they could simply ask.
 
-Usually someone was sharing their screen, while others worked on their own ticket. Often several of us were sharing at once.
+It was not an organised strict mob-programming session (were we would all worked on the same task), nor was there any mandated pair programming either. But it was collaborating in a huddle on stories/tickets. So it would achieve many of the advantages of those formats.
 
-Everyone got feedback from the team instantly. PRs were approved straight away, and changes were tested by several people quickly.
+## Swarm then spread out
 
-## Talking about the agents
+In fact we would naturally swarm and focus on big tickets often. But then spread out to separate tickets again. We would go back and forth like that all day.
 
-These days most of the talk was about AI. How to organise good prompts for Claude. Watching the agents do the actual work. Tips on skills and orchestration, all day long.
+For most there would perhaps be a main thread, usually the most important story, and that person would be sharing their screen. At the same time another would be working on related ticket and also share their screen at the same time. Which you can do in Slack huddles.
 
-I miss that most. Without the huddle, how someone gets a good result from an agent stays in their private chat with it. You review their code without ever hearing how they got there.
+## Agents working, people collaborating
 
-## Come and go
+The change from huddles of previous years was that now most of the actual grunt work is done by AI agents. 
 
-People joined and left all day. Long breaks for lunch. Meetings, focus time, whatever they needed.
+We would suggest changes to each other's prompts as we wrote them. E.g. to instructing an agent to dig up a particular bug that was solved a few months ago and see if there was a pattern, or speed up responses by using subagents, etc. 
 
-So it was never a stressful, strict, weary long meeting. Make it compulsory and that's exactly what it becomes.
+I certainly learned how others used agents and felt I shared my ways of working, and setup of AI tools and skills to automate my daily flow.
 
-We didn't do it every day either. The pod formed when enough of us were around and wanted to.
+## No lone AI silos
 
-## Found by accident
+This collaboration is opposite to the how I often see developers working on their own tickets with their own AI agents without involving others. I call it AI silos. Little sharing or learning from others happens in those setups. 
 
-This isn't a revolutionary way of working. We came upon it by accident.
+In silos code would only shared via code reviews, which has always been a terrible way to learn as people have little to no context, and the feedback is too late. These days usually AI agents would also review it so people are even less inclined to do proper reviews.
 
-After several critical incidents we had long huddles to fix things quickly. Some ran late, which I don't recommend. But people realised it was an effective way to work, and not stressful once the urgency had gone. So we kept huddling for ordinary work.
+People in silos may share some in enthusiast channel/meetup (internally or externally) but very disconnected from actual work flows.
 
-For a remote team it also helps with the cabin fever. We chatted and got to know each other while we worked.
+## No delays, agile principles
 
-## Tooling I'd like
+Another benefit of working in pod huddles is that feedback is instant. If there are rules that Pull Requests needs to be approved that can happen instantly. 
 
-Slack huddles get a lot right, especially letting several people share screens at once. But splitting off was awkward. Leave the team channel for a DM or private channel and the huddle disappears from view, and not everyone can join the chat.
+If only certain members have permissions to some system or action, if they are in the huddle that happens immidietely as well.
 
-Secret huddles aren't particularly friendly. What I'd like:
+When working alone all these causes significant delays. And relies on sending messages and requests and very stop start. Even when pairing you will encounter these delays. 
 
-- **Visible side huddles.** Two of us split off into a smaller huddle, listed next to the main one in the team channel with a topic and who's in it. A PM can find it and knock with a quick question.
-- **One click back.** Leave the side huddle and rejoin the main one without hunting for a channel.
-- **Shared agent output.** Show what an agent just returned without a full screen share.
+In a huddle you may still have to seek outside advice or permission, but less often, and also only one person need to do that whilst the rest can cary on in the huddle. 
 
-Some conversations are private, and nobody has to be available all the time. But everyday collaboration shouldn't be hidden.
+Ideally you would just invite said person into the huddle for a bit.
 
-## Yet
+## How it started but not revolutionary
 
-At my current client we have the long, chatty standup, though not the long pod huddles. Yet.
+These long lived huddles was not something we always did in that team. Instead after many critical security instances (CVEs, php2shell etc) we had a few long running huddles across the company that was ultra effective. The team just simply continued the same convention afterwards.
 
-I'm not proposing another ceremony, or that everyone spends their day on a call. Just leave the huddle open and see who drops in. I will evangelise.
+That people work well together is not something news. But it felt people were pairing less and less, mobbing was rare, and with running lots of AI agents on their own, people could just end up never talking to anyone else.
+
+## Future Tooling
+
+## Make room for it
 
 
-_Drafted with AI assistance; the opinions are mine._
+*Drafted with AI assistance; written by me and importantly the opinions are mine.*  
 {:.post-photo-license}
