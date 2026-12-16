@@ -1,12 +1,12 @@
+@use 'sass:math';
+@use '0-settings/global' as *;
+
 $columns: 12;
 $container-base-width: 1200px;
 $container-offset: $base-spacing-unit;
 
-$mobile:  576px;
 $tablet:  768px;
 $desktop: 992px;
-
-$mq: ( $mobile:$columns, $tablet:$columns, $desktop:$columns );
 
 .container {
   max-width: $container-base-width;
@@ -43,76 +43,25 @@ $mq: ( $mobile:$columns, $tablet:$columns, $desktop:$columns );
 
 /* ========== MOBILE FIRST ========== */
 
-// MOBILE
-@for $i from 0 through $columns {
-  .col-#{$i} {
-    width: percentage( $i / $columns );
+@mixin columns($prefix) {
+  @for $i from 0 through $columns {
+    $width: math.percentage(math.div($i, $columns));
+
+    .col-#{$prefix}#{$i} { width: $width; }
+    .push-#{$prefix}#{$i} { margin-left: $width; }
+    .pull-#{$prefix}#{$i} { margin-right: $width; }
   }
 }
 
-@for $i from 0 through $columns {
-  .push-#{$i} {
-    margin-left: percentage( $i / $columns );
-  }
-}
+@include columns('');
 
-@for $i from 0 through $columns {
-  .pull-#{$i} {
-    margin-right: percentage( $i / $columns );
-  }
-}
-
-
-@each $key, $val in $mq {
-
-  // TABLET
-  @media(min-width: $tablet) {
-
-    @for $i from 0 through $columns {
-      .col-t-#{$i} {
-        width: percentage( $i / $columns );
-      }
-    }
-
-    @for $i from 0 through $columns {
-      .push-t-#{$i} {
-        margin-left: percentage( $i / $columns );
-      }
-    }
-
-    @for $i from 0 through $columns {
-      .pull-t-#{$i} {
-        margin-right: percentage( $i / $columns );
-      }
-    }
-  }
-
-
-  // DESKTOP
-  @media(min-width: $desktop) {
-
-    @for $i from 0 through $columns {
-      .col-d-#{$i} {
-        width: percentage( $i / $columns );
-      }
-    }
-
-    @for $i from 0 through $columns {
-      .push-d-#{$i} {
-        margin-left: percentage( $i / $columns );
-      }
-    }
-
-    @for $i from 0 through $columns {
-      .pull-d-#{$i} {
-        margin-right: percentage( $i / $columns );
-      }
-    }
-  }
-
+@media(min-width: $tablet) {
+  @include columns('t-');
 }
 
 @media(min-width: $desktop) {
+  @include columns('d-');
+
   .d-hide {
     display: none !important;
   }

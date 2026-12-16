@@ -1,3 +1,8 @@
+@use 'sass:color';
+@use '0-settings/global' as *;
+@use '0-settings/colors' as *;
+@use '1-tools/grid';
+
 // Post
 .container-post {
   max-width: 1400px;
@@ -268,7 +273,7 @@
   background: $white;
 //   background: #26272B;
   &:hover {
-    background: darken(#26272B, 3%);
+    background: color.adjust(#26272B, $lightness: -3%);
     .post-nav-title {
       color: $primary-color;
       transition: $global-transition;
@@ -306,7 +311,7 @@
   display: none;
 }
 
-@media only screen and (min-width: $tablet) {
+@media only screen and (min-width: grid.$tablet) {
   .post-layout {
     position: relative;
   }

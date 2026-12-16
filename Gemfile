@@ -1,6 +1,7 @@
 source "https://rubygems.org"
 
 gem "jekyll", "~> 4.4.1"
+gem "jekyll-sass-converter", "~> 3.1" # The theme uses Dart Sass modules.
 gem "bigdecimal" # Liquid 4 requires it explicitly on Ruby 3.4.
 
 group :jekyll_plugins do
