@@ -19,10 +19,5 @@
       <meta name="twitter:image" content="{{"/img" | prepend: site.baseurl | prepend: site.url | append : page.image}}">
       {% if page.image-alt %}<meta name="twitter:image:alt" content="{{page.image-alt}}">{% endif %}
    {% endif %}
-   <style>
-{% capture include_to_scssify %}
-{% include main.scss %}
-{% endcapture %}
-{{ include_to_scssify | scssify }}
-   </style>
+   <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
