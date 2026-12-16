@@ -31,7 +31,7 @@ A colleague called it the "meandering standup". It reminded me of another team I
 
 ## Drop in, drop out
 
-We had a Slack huddle open for hours each day. It was a big team, but usually only four or five of us were in the huddle, mostly developers and testers. Designers and managers dropped in too.
+On that team we had a Slack huddle open for hours each day. It was a big team, but usually only four or five of us were in the huddle, mostly developers and testers. Designers and managers dropped in too.
 
 People would join when they were available, then drop out for lunch, meetings, school runs or just when they wanted to concentrate on their own for a while. I can't think of many other meetings I'd willingly go back to after a long lunch.
 
